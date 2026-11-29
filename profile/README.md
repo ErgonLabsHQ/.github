@@ -22,3 +22,4 @@ Ergon Labs is an AI engineering firm. Lead engineers and AI researchers with exp
 - Website: [ergonlabs.studio](https://www.ergonlabs.studio)
 - Email: [ergonlabs.hq@gmail.com](mailto:ergonlabs.hq@gmail.com)
 - X: [@ErgonLabsHQ](https://x.com/ErgonLabsHQ)
+- LinkedIn: [Ergon Labs](https://www.linkedin.com/company/ergonlabs-studio)
